@@ -11,9 +11,10 @@ export default function Bio() {
             Ethan Eglip is a Filipino composer and arranger based in the Greater Seattle Area.
             He has composed works for various ensembles such as orchestras, wind ensembles, and
             percussion ensembles. Recent works of his include <i>The Narrows</i>, which placed
-            2nd at WMEA's State Solo and Ensemble Composition Division, <i>Pastel Limoncello</i>,
+            2nd at WMEA's State Solo and Ensemble Composition Division and premiered with the Central
+             Washington University Percussion Ensemble in 2026, <i> Pastel Limoncello</i>,
             written for the Seattle Symphony, and <i>Saudade</i>, a concerto for solo oboe and
-            orchestra, which premiered in 2026 with soloist Brooke Lin.
+            orchestra, which also premiered in 2026 with soloist Brooke Lin.
             </p>
             <p>
             He currently studies composition under Yonatan Ron, a graduate student at the
@@ -27,7 +28,7 @@ export default function Bio() {
             as a keyboardist for the 5th Avenue Theatre's Rising Star Production of{" "}
             <i>Jesus Christ Superstar</i> in 2026. Along with playing the piano, Ethan is also a
             music director for productions, including <i>Jesus Christ Superstar</i>,{" "}
-            <i>Into the Woods</i>, and upcoming in <i>The Wizard of Oz</i>. He also participates
+            <i>Into the Woods</i>, and in <i>The Wizard of Oz</i>. He also participates
             in his school's wind ensemble, percussion ensemble, jazz band, and orchestra.
             </p>
             <br />

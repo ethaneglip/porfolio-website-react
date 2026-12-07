@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <>
       <div className="hero-image">
-        <img src="/images/cover.jpg" alt="cover image" />
+        <img src="/images/cover2.jpg" alt="cover image" />
         <div className="hero-text">
           <h1>ETHAN EGLIP</h1>
           <p>composer / arranger / music director</p>
