@@ -16,6 +16,17 @@ export interface Piece {
 
 export const pieces: Piece[] = [
   {
+    slug: "affogatowalnuts",
+    title: "Affogato Walnuts: The Last Bite",
+    meta: "2024 (rev. 2026) / 6' / Difficulty - hard / full orchestra and jazz band",
+    scoreSrc: "/scores/affogatowalnuts.pdf",
+    audioSrc: "/audio/affogatowalnuts.mp3",
+    programNotes: [
+      "‘Twas the night before Christmas, and none made a sound, until you came to the Nutcracker concert, where the big band and orchestra were around. I’m joking, of course, but also this is <i>Affogato Walnuts: The Last Bite</i>! This piece was commissioned by Valerie Harris from Eastlake High School for the 2024 Dueling Nutcracker Concert, where Eastlake Jazz I and Chamber Orchestra played two versions of the Nutcracker Suite. Jazz I is playing the Ellington-Strayhorn arrangement and Chamber playing the original by Tchaikovsky. This piece is based on the finale sequence from the ballet, specifically the <i>Final Waltz and Apotheosis</i>. The name? It comes from random desserts I found that looked like apotheosis and waltz. It sounds good though, right?"
+    ],
+    premiereNote: "<i>Affogato Walnuts: The Last Bite</i> premiered at Eastlake High School on December 13, 2024, and was later revised for Eastlake High School's 2026 Dueling Nutcracker Concert, premiering on December 11, 2026.",
+  },
+  {
     slug: "thenarrows",
     title: "The Narrows",
     meta: "2026 / 6' / Difficulty - hard / percussion ensemble",
